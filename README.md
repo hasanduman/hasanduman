@@ -15,4 +15,4 @@ from the first sketch to the version in people's pockets.
 
 <br>
 
-<sub>Most of my work lives in private repositories. Happy to talk about it.</sub>
+<sub>Most of my work lives in private repositories. Happy to talk about it on <a href="https://www.linkedin.com/in/hasandumann/">LinkedIn</a>.</sub>
