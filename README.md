@@ -15,6 +15,7 @@ from the first sketch to the version in people's pockets.
 </picture>
 
 <br>
+<br>
 
 <p>
   <img src="https://skillicons.dev/icons?i=swift,flutter,dart,ts,react,python,figma&perline=7" alt="Swift, Flutter, Dart, TypeScript, React, Python, Figma" />
