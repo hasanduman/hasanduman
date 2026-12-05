@@ -150,7 +150,21 @@ def main():
     for name, theme in THEMES.items():
         with open(os.path.join(OUT, f"stats-{name}.svg"), "w") as f:
             f.write(render(stats, shown, theme))
+    with open(os.path.join(OUT, "stats.txt"), "w") as f:
+        f.write(render_text(stats, shown))
     print(json.dumps(stats))
+
+
+def render_text(stats, years):
+    """Five short lines: exactly what a pinned gist shows on the profile."""
+    lines = [f"{stats[0][0]} contributions in the last 12 months"]
+    lines.append("  ·  ".join(f"{v} {l}" for v, l, _ in stats[1:3]))
+    recent = years[-3:]
+    peak = max(n for _, n in recent)
+    for year, n in recent:
+        filled = round(20 * n / peak)
+        lines.append(f"{year}  {'█' * filled}{'░' * (20 - filled)}  {n:>5,}")
+    return "\n".join(lines) + "\n"
 
 
 if __name__ == "__main__":

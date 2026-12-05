@@ -38,3 +38,22 @@ jobs:
           git add .
           git commit -qm "Update stats card"
           git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+
+      # Pinned "GitHub activity" gist. Needs a classic token with only the
+      # `gist` scope, saved as the GIST_TOKEN secret; skipped without it.
+      - name: Update pinned gist
+        env:
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID: 719eeb4c2b7235e2f81fca1fab1dc92e
+        if: env.GIST_TOKEN != ''
+        run: |
+          python3 - <<'EOF'
+          import json, os, urllib.request
+          body = {"files": {"activity.txt": {"content": open("dist/stats.txt").read()}}}
+          req = urllib.request.Request(
+              f"https://api.github.com/gists/{os.environ['GIST_ID']}",
+              data=json.dumps(body).encode(), method="PATCH",
+              headers={"Authorization": f"bearer {os.environ['GIST_TOKEN']}",
+                       "Accept": "application/vnd.github+json"})
+          urllib.request.urlopen(req).read()
+          EOF
