@@ -9,6 +9,13 @@ from the first sketch to the version in people's pockets.
 
 <br>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasanduman/hasanduman/output/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/hasanduman/hasanduman/output/stats-light.svg" alt="GitHub contribution stats" width="100%">
+</picture>
+
+<br>
+
 <p>
   <img src="https://skillicons.dev/icons?i=swift,flutter,dart,ts,react,python,figma&perline=7" alt="Swift, Flutter, Dart, TypeScript, React, Python, Figma" />
 </p>
