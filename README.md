@@ -3,7 +3,7 @@
 Software engineer based in **Istanbul**, building mobile and web products end to end:
 from the first sketch to the version in people's pockets.
 
-- Currently building at [**SNT Akademi**](https://github.com/SNT-AKADEMI) and [**Redlight Apps**](https://github.com/RedlightApps)
+- Currently building at [**SNT Akademi**](https://github.com/SNT-AKADEMI)
 - Focused on native iOS, cross-platform mobile and the tooling around them
 - Care most about clean architecture, fast feedback loops and details users can feel
 
